@@ -128,6 +128,16 @@ call `log_step` deliberately.
 
 ---
 
+## Auto-log rule (drop into your CLAUDE.md)
+
+The most reliable "hands-free" path isn't a dumb trigger — it's a one-paragraph rule that
+tells the agent to call `log_step` at every big step. The canonical copy lives in
+**[`CLAUDE-RULE.md`](./CLAUDE-RULE.md)** — paste it into your global `~/.claude/CLAUDE.md`
+(covers every project at once) and/or each project's `CLAUDE.md`. It defines what counts
+as a "big step", the project keys, and the partner-facing writing style.
+
+---
+
 ## Why one locked write-core
 
 Every writer — MCP, CLI, hook, even the screenshot agent (`commitPaths()`) — funnels
