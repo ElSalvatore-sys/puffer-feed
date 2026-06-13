@@ -1,0 +1,20 @@
+{
+  "name": "puffer-feed",
+  "version": "1.0.0",
+  "description": "One-line auto-feed for ThePuffer build tracker — MCP server + CLI + opt-in hook over a single locked git write-core.",
+  "type": "module",
+  "bin": { "puffer": "bin/puffer.mjs" },
+  "scripts": {
+    "test": "node test-core.mjs",
+    "mcp": "node mcp-server.mjs",
+    "puffer": "node bin/puffer.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/ElSalvatore-sys/puffer-feed.git" },
+  "keywords": ["mcp", "model-context-protocol", "thepuffer", "tracker", "claude"]
+}
